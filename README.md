@@ -143,3 +143,7 @@ npm run docs:check              # 文档卫生检查
 
 清单脚本默认读 `MUSTER_UPSTREAM_DIR` 环境变量，未设置时回退到 `../nakama`
 （即与本仓库同级的本地检出）。这只用于**扫描测试清单**，不参与构建与运行。
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
